@@ -55,3 +55,11 @@ And then paste it in the ``id`` line! Simple as!
 And thus you should be golden! Here's how he'd respond with that in mind:
 
 ![drewresponse](https://github.com/user-attachments/assets/6ef3bbcd-72f2-4676-bd8b-16bb24b1cb99)
+
+Extra: 
+
+![tuff](https://github.com/user-attachments/assets/dda9be55-212c-467c-b82e-af619477701a)
+
+Normally you won't need to specifically ask him for the traits, but since Griffith is also someone he idolizes, it was necessary. 
+
+For other users, yeah he'd likely already mention their traits by just asking who they are.
