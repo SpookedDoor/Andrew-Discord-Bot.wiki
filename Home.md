@@ -16,7 +16,7 @@ I did end up managing to add it a day later though, and thus progress was finall
 And an hour later that same day; Dragonary was invited onto the project and was the reason I started using Github. (And whattya know, he was a godsend for the project.)
 The lesser-experienced "coder" paired with a guy who actually knows his stuff? That's peak right there.
 
-## The beginning of Andrew-bot
+## The History of Andrew-bot
 
 ![image](https://github.com/user-attachments/assets/c7ea5fe9-cd97-4dc0-b890-30db1c4ea8bf)
 
