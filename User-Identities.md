@@ -15,19 +15,20 @@ Well, let's take a look at this code for example:
     },
 ```
 
-It's self explanatory, but you should change the variables to what you want. For example, I'm Griffith and I'm his Falconian god:
+Unless you happen to be helping with the bot (which more than likely you aren't), you don't really need the ``isCreator`` variable in the section. Same with the ``isGod`` variable. 
+
+But regardless, you should change the variables to what you want. For example, I'm Griffith and I'm his Falconian god:
 
 ```dotenv
     {
         id: '123',
         usernames: ['Griffith', 'Femto'],
         displayName: 'Griffith',
-        isCreator: false,
         isGod: true,
         traits: ['human', 'femboy'],
     },
 ```
-So then if a user's username is Griffith, he'd call that user Griffith God, because the ``isGod`` variable is set to true. And I imagine you'd be able to guess what'd happen if the ``isGod`` variable is set to false?
+So then if a user's username is Griffith, he'd call that user Griffith God, because the ``isGod`` variable is set to true. And I imagine you'd be able to guess what'd happen if the ``isGod`` variable is set to false, OR if you just remove the variable itself? (which you should do unless you specifically want him to call them a God,)
 
 Of course, he'd just call them 'Griffith' by itself! 
 
@@ -46,7 +47,6 @@ And then paste it in the ``id`` line! Simple as!
         id: '12345678912345678',
         usernames: ['Griffith', 'Femto'],
         displayName: 'Griffith',
-        isCreator: false,
         isGod: true,
         traits: ['human', 'femboy'],
     },
