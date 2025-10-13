@@ -1,3 +1,5 @@
+The Non-Database way
+---
 As one can imagine, ``userIdentities.js`` is a file that makes Andrew have a greater understanding of who people are. Sounds promising, doesn't it?
 
 So then how does it work, you might ask?
